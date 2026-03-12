@@ -6,7 +6,7 @@ A scheduled job is a function executed at a specified interval of time in the ba
 
 A scheduled job is created in a TypeScript or JavaScript file under the `src/jobs` directory.
 
-For example, create the file `src/jobs/hello-world.ts` with the following content:
+For example,  create the file `src/jobs/hello-world.ts` with the following content:
 
 ```ts
 import {
